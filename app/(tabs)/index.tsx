@@ -56,7 +56,7 @@ const styles = StyleSheet.create({
   firstname: {
     color: '#555',
     fontSize: 32,
-    fontWeight: '300',
+    fontWeight: '600',
     letterSpacing: 6,
     textTransform: 'uppercase',
     marginTop: 4,
